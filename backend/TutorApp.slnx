@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TutorApp.Api/TutorApp.Api.csproj" />
+  <Project Path="TutorApp.Core/TutorApp.Core.csproj" />
+  <Project Path="TutorApp.Infrastructure/TutorApp.Infrastructure.csproj" />
+  <Project Path="TutorApp.Tests/TutorApp.Tests.csproj" />
+</Solution>
